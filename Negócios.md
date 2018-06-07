@@ -1,1 +1,1 @@
-Pasta para anexar arquivos referentes aos negócios do sistema (Documentação).
+Pasta para linkar arquivos referentes aos negócios do sistema (Documentação).
