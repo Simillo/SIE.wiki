@@ -1,0 +1,1 @@
+Pasta para anexar arquivos referentes aos negócios do sistema (Documentação).
